@@ -31,4 +31,4 @@ Focado em <em>boas práticas</em>, <em>controle de estado</em> e uso eficiente d
 
 ---
 
-
+Segue o link do projeto: https://texto-alternado.vercel.app/
